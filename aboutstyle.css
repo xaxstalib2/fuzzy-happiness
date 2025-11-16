@@ -1,0 +1,159 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    box-sizing: border-box;
+}
+
+body{
+    background: transparent
+    color: #060101;
+}
+
+/* HEADER */
+header{
+    width: 100%;
+    padding: 20px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0;
+    left: 0;
+    background: rgba(13, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    z-index: 100;
+}
+
+header .logo{
+    color: #fff;
+    font-size: 1.8em;
+    font-weight: bold;
+}
+
+header nav a{
+    color: #fff;
+    margin-left: 30px;
+    text-decoration: none;
+    font-size: 1.1em;
+}
+
+header nav a:hover{
+    color: #ffd700;
+}
+
+/* HERO */
+.hero{
+    background: url('https://images.unsplash.com/photo-1500048993959-d6d4d2a124ab?auto=format&fit=crop&w=1400&q=80')
+        no-repeat center/cover;
+    height: 90vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #0a0707;
+    padding: 0 40px;
+}
+
+.hero-content h1{
+    font-size: 3em;
+    margin-bottom: 10px;
+}
+
+.hero-content p{
+    font-size: 1.2em;
+    max-width: 700px;
+}
+
+/* ABOUT */
+.about{
+    padding: 70px 80px;
+    text-align: center;
+}
+
+.about h2{
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+/* SERVICES */
+.services{
+    padding: 70px 80px;
+    text-align: center;
+    background: #3e4f74;
+}
+
+.services h2{
+    font-size: 2.5em;
+    margin-bottom: 40px;
+}
+
+.service-box{
+    background: #fff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.service-box h3{
+    font-size: 1.6em;
+    margin-bottom: 10px;
+}
+
+/* CONTACT */
+.contact{
+    padding: 70px 80px;
+    text-align: center;
+    background: #455576;
+}
+
+.contact h2{
+    font-size: 2.5em;
+    margin-bottom: 20px;
+}
+
+.contact-info p{
+    font-size: 1.1em;
+    margin: 10px 0;
+}
+
+.contact-form{
+    margin-top: 30px;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.contact-form input,
+.contact-form textarea{
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+.contact-form button{
+    width: 100%;
+    padding: 12px;
+    background: #0a3d62;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 1.2em;
+    cursor: pointer;
+}
+
+.contact-form button:hover{
+    background: #0a2b46;
+}
+
+/* FOOTER */
+footer{
+    text-align: center;
+    padding: 20px;
+    background: #0a3d62;
+    color: white;
+    margin-top: 50px;
+}

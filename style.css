@@ -1,0 +1,256 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('193ecbf389570118d51e658cfefc9746.jpg') no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+header{
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px 100px;
+    
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+
+.logo{
+    font-size: 2em;
+    color: #fff;
+    user-select: none;
+}
+.navigation a{
+    position: relative;
+    font-size: 1.1em;
+    color: #fff;
+    font-weight: 500;
+    margin-left: 40px;
+}
+
+.navigation a::after{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    width: 100%;
+    height: 3px;
+    background: #fff;
+    border-radius: 5px;
+    transform-origin: right;
+    transform: scaleX(0);
+    transition: transform .5s;
+}
+
+.navigation a:hover:after{
+    transform-origin: left;
+    transform: scaleX(1);
+    
+}
+
+.navigation .btnLogin-popup{
+   width: 130px;
+   height: 50px;
+   background: transparent;
+   border: 2px solid #fff;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.1em;
+    color: #fff;
+    font-weight: 500;
+    margin-left: 40px;
+    transition: 5px;
+}
+
+.navigation .btnLogin-popup:hover{
+    background: #fff;
+    color: rgb(14, 1, 1);
+    
+}
+
+/* FIXED LOGIN + REGISTER TOGGLE SYSTEM */
+
+.wrapper {
+    position: relative;
+    width: 400px;
+    height: 440px;
+    background: transparent;
+    border: 2px solid rgba(255, 255, 255, .5);
+    border-radius: 20px;
+    backdrop-filter: blur(20px);
+    box-shadow: 0 0 30px rgba(0, 0, 0, .5);
+    overflow: hidden;
+    transition: 0.5s ease;
+}
+
+/* When ACTIVE → show register form */
+.wrapper.active {
+    height: 520px;
+}
+
+.form-box {
+    position: absolute;
+    width: 100%;
+    padding: 40px;
+    transition: 0.4s ease;
+}
+
+/* LOGIN FORM (Default visible) */
+.form-box.login {
+    left: 0;
+}
+
+/* REGISTER FORM (Initially hidden to the right) */
+.form-box.register {
+    left: 100%;
+}
+
+/* When wrapper is active, slide register IN and login OUT */
+.wrapper.active .form-box.login {
+    left: -100%;
+}
+
+.wrapper.active .form-box.register {
+    left: 0;
+}
+
+/* CLOSE BUTTON */
+.icon-close {
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 45px;
+    height: 45px;
+    background: #162938;
+    font-size: 2em;
+    color: #fff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-bottom-left-radius: 20px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+
+.form-box h2{
+    font-size: 2em;
+    color: rgb(238, 237, 237);
+    text-align: center;
+
+}
+
+.input-box{
+    position: relative;
+    width: 300px;
+    height: 50px;
+    border-bottom: 2px solid #162938;
+    margin: 30px 0;
+}
+
+.input-box label{
+    position: absolute;
+    top: 50px;
+    left: 5px;
+    transform: translateY(-50px);
+    font-size: 1em;
+    color: #edf0f2;
+    font-weight: 500;
+    pointer-events: none;
+    transition: .5s;
+}
+
+.input-box input:focus ~ label,
+.input-box input:valid ~ label{
+    top: -.5px;
+}
+.input-box input{
+    width: 100%;
+    height: 100%;
+    background: transparent;
+    border: none;
+    outline: none;
+    font-size: 1em;
+    font-weight: 600;
+    padding: 0 35px 0 5px;
+}
+
+.input-box .icon{
+    position: absolute;
+    right: 8px;
+    font-size: 1.2em;
+    color: #eff1f2;
+    line-height: 57px;
+
+}
+
+.remember-forgot{
+    font-size: .9em;
+    color: #5d9fd2;
+    font-weight: 500;
+    margin: -15px 0 15px;
+    display: flex; 
+    justify-content: space-between;
+}
+
+.remember-forgot label input{
+    accent-color: #5d9fd2;
+    margin-right: 3px;
+}
+
+.remember-forgot a{
+    color: #a520b7;
+    text-decoration: none;
+}
+
+.remember-forgot a:hover{
+    text-decoration: underline;
+}
+
+.btn{
+    width: 100%;
+    height: 45px;
+    background: #0e1418;
+    border: none;
+    outline: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 1.2em;
+    font-weight: 600;
+    color: #fff;
+    font-weight: 500;
+}
+
+.login-register{
+    font-size: .9em;
+    color: #edf0f2;
+    text-align: center;
+    font-weight: 500;
+    margin: 25px 0 10px;
+}
+
+.login-register p a{
+    color: #8b0a9c;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.login-register p a:hover{
+    text-decoration: underline;
+}
+
